@@ -1,0 +1,11 @@
+[package]
+name = "autodoc"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+mdbook-core = { version = "0.5.1", default-features = false  }
+mdbook-driver = { version = "0.5.1", default-features = false  }
+mdbook-summary = { version = "0.5.1", default-features = false  }
+open = { version = "5.3.3", default-features = false }
+walkdir = { version = "2.5.0", default-features = false }
